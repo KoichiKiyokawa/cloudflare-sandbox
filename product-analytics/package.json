@@ -29,14 +29,14 @@
     "solid-js": "2.0.4"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "5.20261125.1",
+    "@cloudflare/workers-types": "5.20261128.1",
     "@solidjs/vite-plugin": "3.0.1",
-    "@types/node": "24.13.2",
+    "@types/node": "24.19.4",
     "miniflare": "5.20261123.1-beta",
     "playwright-core": "1.65.1",
     "typescript": "6.0.3",
     "vite": "8.4.0",
-    "wrangler": "4.168.0"
+    "wrangler": "4.169.0"
   },
-  "packageManager": "pnpm@12.22.0"
+  "packageManager": "pnpm@12.24.0"
 }
