@@ -11,7 +11,7 @@ runs:
   steps:
     - uses: actions/setup-node@v4
       with:
-        node-version: lts/*
+        node-version-file: ${{ inputs.dir }}/.node-version
     - name: Install dependencies
       run: cd ${{ inputs.dir }} && corepack enable pnpm && pnpm install --frozen-lockfile
       shell: bash
