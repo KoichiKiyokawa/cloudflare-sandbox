@@ -44,7 +44,7 @@
     "tailwindcss": "4.3.5",
     "typescript": "5.9.3",
     "vite": "6.4.6",
-    "vite-tsconfig-paths": "4.3.2",
+    "vite-tsconfig-paths": "6.1.1",
     "wrangler": "4.176.0"
   },
   "engines": {
