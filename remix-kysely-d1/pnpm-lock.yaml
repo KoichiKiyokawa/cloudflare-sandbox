@@ -12,7 +12,7 @@ importers:
     dependencies:
       '@conform-to/react':
         specifier: 1.21.5
-        version: 1.21.5(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        version: 1.21.5(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@conform-to/zod':
         specifier: 1.21.5
         version: 1.21.5(zod@4.6.6)
@@ -24,7 +24,7 @@ importers:
         version: 2.17.5(@cloudflare/workers-types@5.20261217.1)(typescript@5.9.3)
       '@remix-run/react':
         specifier: 2.17.5
-        version: 2.17.5(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(typescript@5.9.3)
+        version: 2.17.5(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3)
       bcryptjs:
         specifier: 3.0.3
         version: 3.0.3
@@ -44,11 +44,11 @@ importers:
         specifier: 5.20261216.0
         version: 5.20261216.0(@types/node@20.12.7)
       react:
-        specifier: 18.3.1
-        version: 18.3.1
+        specifier: 19.3.1
+        version: 19.3.1
       react-dom:
         specifier: 18.3.1
-        version: 18.3.1(react@18.3.1)
+        version: 18.3.1(react@19.3.1)
       zod:
         specifier: 4.6.6
         version: 4.6.6
@@ -73,7 +73,7 @@ importers:
         version: 1.62.1
       '@remix-run/dev':
         specifier: 2.17.5
-        version: 2.17.5(@remix-run/react@2.17.5(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(typescript@5.9.3))(@types/node@20.12.7)(jiti@2.7.0)(lightningcss@1.33.0)(typescript@5.9.3)(vite@6.4.6(@types/node@20.12.7)(jiti@2.7.0)(lightningcss@1.33.0))(wrangler@3.114.17(@cloudflare/workers-types@5.20261217.1))
+        version: 2.17.5(@remix-run/react@2.17.5(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3))(@types/node@20.12.7)(jiti@2.7.0)(lightningcss@1.33.0)(typescript@5.9.3)(vite@6.4.6(@types/node@20.12.7)(jiti@2.7.0)(lightningcss@1.33.0))(wrangler@3.114.17(@cloudflare/workers-types@5.20261217.1))
       '@tailwindcss/vite':
         specifier: 4.3.5
         version: 4.3.5(vite@6.4.6(@types/node@20.12.7)(jiti@2.7.0)(lightningcss@1.33.0))
@@ -84,11 +84,11 @@ importers:
         specifier: ^20.12.7
         version: 20.12.7
       '@types/react':
-        specifier: 18.3.33
-        version: 18.3.33
+        specifier: 19.3.4
+        version: 19.3.4
       '@types/react-dom':
         specifier: 18.3.7
-        version: 18.3.7(@types/react@18.3.33)
+        version: 18.3.7(@types/react@19.3.4)
       better-sqlite3:
         specifier: 9.6.0
         version: 9.6.0
@@ -1819,16 +1819,13 @@ packages:
   '@types/node@20.12.7':
     resolution: {integrity: sha512-wq0cICSkRLVaf3UGLMGItu/PtdY7oaXaI/RVU+xliKVOtRna3PRY57ZDfztpDL0n11vfymMUnXv8QwYCO7L1wg==}
 
-  '@types/prop-types@15.7.12':
-    resolution: {integrity: sha512-5zvhXYtRNRluoE/jAp4GVsSduVUzNWKkOZrCDBWYtE7biZywwdC2AcEzg+cSMLFRfVgeAFqpfNabiPjxFddV1Q==}
-
   '@types/react-dom@18.3.7':
     resolution: {integrity: sha512-MEe3UeoENYVFXzoXEWsvcpg6ZvlrFNlOQ7EOsvhI3CfAXwzPfO8Qwuxd40nepsYKqyyVQnTdEfv68q91yLcKrQ==}
     peerDependencies:
       '@types/react': ^18.0.0
 
-  '@types/react@18.3.33':
-    resolution: {integrity: sha512-+Ytb0uX6HEePdv//VP1wwFa2HmJQRJ3avEI6afVUcnpgBDPw25+7nFJMov3sVDqBigSPz+RaPRNrAqYKeAFXDw==}
+  '@types/react@19.3.4':
+    resolution: {integrity: sha512-T+yZThgNTZ3fbdj82vUZZMO8JtHd6YiHXHhd65LkIyi8wrWmc3rMXgQsFM0M7AqNqkr+A0Yvvg9+Do6MlK5GbA==}
 
   '@types/unist@2.0.10':
     resolution: {integrity: sha512-IfYcSBWE3hLpBg8+X2SEa8LVkJdJEkT2Ese2aaLs3ptGdVtABxndrMaxuFlQ1qdFf9Q5rDvDpxI3WwgvKFAsQA==}
@@ -3701,8 +3698,8 @@ packages:
     peerDependencies:
       react: '>=16.8'
 
-  react@18.3.1:
-    resolution: {integrity: sha512-wS+hAgJShR0KhEvPJArfuPVN1+Hz1t0Y6n5jLrGQbkb4urgPE/0Rve+1kMB1v/oWgHgm4WIcV+i7F2pTVj+2iQ==}
+  react@19.3.1:
+    resolution: {integrity: sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw==}
     engines: {node: '>=0.10.0'}
 
   readable-stream@2.3.8:
@@ -4767,11 +4764,11 @@ snapshots:
 
   '@conform-to/dom@1.21.5': {}
 
-  '@conform-to/react@1.21.5(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@conform-to/react@1.21.5(react-dom@18.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@conform-to/dom': 1.21.5
-      react: 18.3.1
-      react-dom: 18.3.1(react@18.3.1)
+      react: 19.3.1
+      react-dom: 18.3.1(react@19.3.1)
 
   '@conform-to/zod@1.21.5(zod@4.6.6)':
     dependencies:
@@ -5446,7 +5443,7 @@ snapshots:
     optionalDependencies:
       typescript: 5.9.3
 
-  '@remix-run/dev@2.17.5(@remix-run/react@2.17.5(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(typescript@5.9.3))(@types/node@20.12.7)(jiti@2.7.0)(lightningcss@1.33.0)(typescript@5.9.3)(vite@6.4.6(@types/node@20.12.7)(jiti@2.7.0)(lightningcss@1.33.0))(wrangler@3.114.17(@cloudflare/workers-types@5.20261217.1))':
+  '@remix-run/dev@2.17.5(@remix-run/react@2.17.5(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3))(@types/node@20.12.7)(jiti@2.7.0)(lightningcss@1.33.0)(typescript@5.9.3)(vite@6.4.6(@types/node@20.12.7)(jiti@2.7.0)(lightningcss@1.33.0))(wrangler@3.114.17(@cloudflare/workers-types@5.20261217.1))':
     dependencies:
       '@babel/core': 7.24.3
       '@babel/generator': 7.24.1
@@ -5459,7 +5456,7 @@ snapshots:
       '@mdx-js/mdx': 2.3.0
       '@npmcli/package-json': 4.0.1
       '@remix-run/node': 2.17.5(typescript@5.9.3)
-      '@remix-run/react': 2.17.5(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(typescript@5.9.3)
+      '@remix-run/react': 2.17.5(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3)
       '@remix-run/router': 1.23.3
       '@remix-run/server-runtime': 2.17.5(typescript@5.9.3)
       '@types/mdx': 2.0.12
@@ -5539,14 +5536,14 @@ snapshots:
     optionalDependencies:
       typescript: 5.9.3
 
-  '@remix-run/react@2.17.5(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(typescript@5.9.3)':
+  '@remix-run/react@2.17.5(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3)':
     dependencies:
       '@remix-run/router': 1.23.3
       '@remix-run/server-runtime': 2.17.5(typescript@5.9.3)
-      react: 18.3.1
-      react-dom: 18.3.1(react@18.3.1)
-      react-router: 6.30.4(react@18.3.1)
-      react-router-dom: 6.30.4(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      react: 19.3.1
+      react-dom: 18.3.1(react@19.3.1)
+      react-router: 6.30.4(react@19.3.1)
+      react-router-dom: 6.30.4(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       turbo-stream: 2.4.1
     optionalDependencies:
       typescript: 5.9.3
@@ -5831,15 +5828,12 @@ snapshots:
     dependencies:
       undici-types: 5.26.5
 
-  '@types/prop-types@15.7.12': {}
-
-  '@types/react-dom@18.3.7(@types/react@18.3.33)':
+  '@types/react-dom@18.3.7(@types/react@19.3.4)':
     dependencies:
-      '@types/react': 18.3.33
+      '@types/react': 19.3.4
 
-  '@types/react@18.3.33':
+  '@types/react@19.3.4':
     dependencies:
-      '@types/prop-types': 15.7.12
       csstype: 3.2.4
 
   '@types/unist@2.0.10': {}
@@ -7893,29 +7887,27 @@ snapshots:
       minimist: 1.2.8
       strip-json-comments: 2.0.1
 
-  react-dom@18.3.1(react@18.3.1):
+  react-dom@18.3.1(react@19.3.1):
     dependencies:
       loose-envify: 1.4.0
-      react: 18.3.1
+      react: 19.3.1
       scheduler: 0.23.2
 
   react-refresh@0.14.0: {}
 
-  react-router-dom@6.30.4(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
+  react-router-dom@6.30.4(react-dom@18.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@remix-run/router': 1.23.3
-      react: 18.3.1
-      react-dom: 18.3.1(react@18.3.1)
-      react-router: 6.30.4(react@18.3.1)
+      react: 19.3.1
+      react-dom: 18.3.1(react@19.3.1)
+      react-router: 6.30.4(react@19.3.1)
 
-  react-router@6.30.4(react@18.3.1):
+  react-router@6.30.4(react@19.3.1):
     dependencies:
       '@remix-run/router': 1.23.3
-      react: 18.3.1
+      react: 19.3.1
 
-  react@18.3.1:
-    dependencies:
-      loose-envify: 1.4.0
+  react@19.3.1: {}
 
   readable-stream@2.3.8:
     dependencies:
