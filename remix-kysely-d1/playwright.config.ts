@@ -1,5 +1,7 @@
 import { defineConfig, devices } from "@playwright/test";
 
+const port = process.env.E2E_PORT ?? "8788";
+
 /**
  * Read environment variables from file.
  * https://github.com/motdotla/dotenv
@@ -24,7 +26,7 @@ export default defineConfig({
 	/* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
 	use: {
 		/* Base URL to use in actions like `await page.goto('/')`. */
-		// baseURL: 'http://127.0.0.1:3000',
+		baseURL: `http://localhost:${port}`,
 
 		/* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
 		trace: "on-first-retry",
@@ -70,8 +72,10 @@ export default defineConfig({
 
 	/* Run your local dev server before starting the tests */
 	webServer: {
-		command: "pnpm dev",
-		url: "http://localhost:5173/",
+		command:
+			`pnpm task build && pnpm task migrate:apply && pnpm wrangler pages dev ./build/client --port ${port} --binding SESSION_SECRET=playwright-local-only`,
+		url: `http://localhost:${port}/login`,
 		reuseExistingServer: !process.env.CI,
+		timeout: 180 * 1000,
 	},
 });
