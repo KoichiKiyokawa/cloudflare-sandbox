@@ -5,11 +5,13 @@ on:
     paths:
       - remix-kysely-d1/**
       - .github/**
+      - actions/**
   pull_request:
     branches: [ main ]
     paths:
       - remix-kysely-d1/**
       - .github/**
+      - actions/**
 
 jobs:
   test:
