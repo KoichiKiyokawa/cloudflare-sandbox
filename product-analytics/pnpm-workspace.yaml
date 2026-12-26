@@ -1,4 +1,4 @@
 allowBuilds:
   "esbuild@0.28.2": true
   "fsevents@2.3.3": true
-  "workerd@1.20261123.1": true
+  "workerd@1.20261216.1": true
