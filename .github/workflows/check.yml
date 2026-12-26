@@ -1,0 +1,35 @@
+name: Check
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - remix-kysely-d1/**
+      - .github/**
+      - actions/**
+  pull_request:
+    branches: [ main ]
+    paths:
+      - remix-kysely-d1/**
+      - .github/**
+      - actions/**
+
+jobs:
+  check:
+    defaults:
+      run:
+        working-directory: remix-kysely-d1
+    timeout-minutes: 20
+    runs-on: ubuntu-22.04
+    steps:
+    - uses: actions/checkout@v4
+    - uses: ./actions/setup
+      with:
+        dir: remix-kysely-d1
+    - name: Check @remix-run versions
+      run: pnpm task check:remix-run-version
+    - name: Lint
+      run: pnpm task lint
+    - name: Typecheck
+      run: pnpm task typecheck
+    - name: Build
+      run: pnpm task build
