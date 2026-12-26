@@ -43,7 +43,7 @@
     "sql-formatter": "15.10.1",
     "tailwindcss": "4.3.5",
     "typescript": "5.9.3",
-    "vite": "6.4.6",
+    "vite": "8.4.4",
     "vite-tsconfig-paths": "4.3.2",
     "wrangler": "4.176.0"
   },
