@@ -29,8 +29,8 @@
     "@biomejs/biome": "2.6.11",
     "@cloudflare/workers-types": "4.20240405.0",
     "@go-task/cli": "3.36.0",
-    "@playwright/experimental-ct-react": "^1.43.1",
-    "@playwright/test": "^1.43.1",
+    "@playwright/experimental-ct-react": "1.62.1",
+    "@playwright/test": "1.62.1",
     "@remix-run/dev": "2.8.1",
     "@tailwindcss/vite": "4.0.0-alpha.11",
     "@types/bcryptjs": "2.4.6",
@@ -50,5 +50,14 @@
   "engines": {
     "node": ">=18.0.0"
   },
-  "packageManager": "pnpm@9.0.4"
+  "packageManager": "pnpm@9.0.4",
+  "pnpm": {
+    "packageExtensions": {
+      "@playwright/experimental-ct-react@1.62.1": {
+        "dependencies": {
+          "vite": "8.4.6"
+        }
+      }
+    }
+  }
 }

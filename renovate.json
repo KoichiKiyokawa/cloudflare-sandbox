@@ -1,3 +1,10 @@
 {
-  "extends": ["github>KoichiKiyokawa/renovate-config"]
+  "extends": ["github>KoichiKiyokawa/renovate-config"],
+  "packageRules": [
+    {
+      "description": "@playwright/test と @playwright/experimental-ct-react は同じ版でなければ CI が落ちるため、Renovate が別々の版を提案しないよう1つの版に固定する。上げるときは両方をこの値に揃えて手で変更する。",
+      "matchPackageNames": ["@playwright/test", "@playwright/experimental-ct-react"],
+      "allowedVersions": "1.62.1"
+    }
+  ]
 }
