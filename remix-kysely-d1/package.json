@@ -42,22 +42,13 @@
     "node-fetch": "3.3.2",
     "sql-formatter": "15.10.1",
     "tailwindcss": "4.3.5",
-    "typescript": "5.9.3",
-    "vite": "6.4.6",
-    "vite-tsconfig-paths": "4.3.2",
+    "typescript": "7.1.2",
+    "vite": "8.4.4",
+    "vite-tsconfig-paths": "6.1.1",
     "wrangler": "4.176.0"
   },
   "engines": {
     "node": ">=18.0.0"
   },
-  "packageManager": "pnpm@9.15.9",
-  "pnpm": {
-    "packageExtensions": {
-      "@playwright/experimental-ct-react@1.62.1": {
-        "dependencies": {
-          "vite": "8.4.6"
-        }
-      }
-    }
-  }
+  "packageManager": "pnpm@9.15.9"
 }
