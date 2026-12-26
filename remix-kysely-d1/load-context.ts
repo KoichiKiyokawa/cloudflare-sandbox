@@ -3,11 +3,14 @@ import {
 	createWorkersKVSessionStorage,
 } from "@remix-run/cloudflare";
 import type { GetLoadContextFunction } from "@remix-run/cloudflare-pages";
-import type { PlatformProxy } from "wrangler";
 import { getDb } from "./app/lib/db";
 
-type Cloudflare = Omit<PlatformProxy<Env>, "dispose" | "ctx"> & {
-	ctx: ExecutionContext;
+type PagesCloudflare = Parameters<
+	GetLoadContextFunction<Env>
+>[0]["context"]["cloudflare"];
+
+type Cloudflare = Pick<PagesCloudflare, "cf" | "ctx" | "caches"> & {
+	env: Env;
 };
 
 declare module "@remix-run/cloudflare" {
