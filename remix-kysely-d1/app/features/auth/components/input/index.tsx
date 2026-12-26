@@ -8,8 +8,10 @@ type Props = {
 export function Input({ label, errors, ...props }: Props) {
 	return (
 		<div>
-			<label className="block">{label}</label>
-			<input {...props} className="rounded w-full p-2" />
+			<label className="block">
+				<span className="block">{label}</span>
+				<input {...props} className="rounded w-full p-2" />
+			</label>
 			<ErrorMessageList>{errors}</ErrorMessageList>
 		</div>
 	);
