@@ -6,7 +6,9 @@ import type { GetLoadContextFunction } from "@remix-run/cloudflare-pages";
 import type { PlatformProxy } from "wrangler";
 import { getDb } from "./app/lib/db";
 
-type Cloudflare = Omit<PlatformProxy<Env>, "dispose">;
+type Cloudflare = Omit<PlatformProxy<Env>, "dispose" | "ctx"> & {
+	ctx: ExecutionContext;
+};
 
 declare module "@remix-run/cloudflare" {
 	interface AppLoadContext {
