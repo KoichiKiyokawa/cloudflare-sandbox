@@ -5,6 +5,11 @@
       "description": "@playwright/test と @playwright/experimental-ct-react は同じ版でなければ CI が落ちるため、Renovate が別々の版を提案しないよう1つの版に固定する。上げるときは両方をこの値に揃えて手で変更する。",
       "matchPackageNames": ["@playwright/test", "@playwright/experimental-ct-react"],
       "allowedVersions": "1.62.1"
+    },
+    {
+      "description": "@remix-run/* は同じ版に揃える必要があるため、1つのグループにまとめる。セキュリティ更新は vulnerabilityAlerts 側の groupName (既定 null) で上書きされるため、このグループには入らず個別の PR になる。その場合は CI の版チェックが失敗する。",
+      "matchPackageNames": ["@remix-run/{/,}**"],
+      "groupName": "remix-run"
     }
   ]
 }

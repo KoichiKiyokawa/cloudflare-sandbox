@@ -7,6 +7,9 @@ tasks:
     deps: [build]
   lint:
     cmd: pnpm biome lint .
+  check:remix-run-version:
+    desc: Check that all @remix-run/* packages use the same version
+    cmd: node scripts/check-remix-run-version.mjs
   start:
     cmd: wrangler pages dev ./build/client
   typecheck:
