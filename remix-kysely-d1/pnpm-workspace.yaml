@@ -1,0 +1,9 @@
+allowBuilds:
+  "@ariga/atlas@1.4.6": true
+  "@go-task/cli@3.55.0": true
+  "esbuild@0.17.19": true
+  "esbuild@0.17.6": true
+  "esbuild@0.20.2": true
+  "esbuild@0.25.12": true
+  "esbuild@0.28.2": true
+  "workerd@1.20261216.1": true
