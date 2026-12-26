@@ -42,7 +42,7 @@
     "node-fetch": "3.3.2",
     "sql-formatter": "15.10.1",
     "tailwindcss": "4.3.5",
-    "typescript": "5.9.3",
+    "typescript": "7.1.2",
     "vite": "6.4.6",
     "vite-tsconfig-paths": "4.3.2",
     "wrangler": "4.176.0"
