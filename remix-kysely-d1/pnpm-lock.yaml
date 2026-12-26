@@ -33,11 +33,11 @@ importers:
         specifier: 5.1.4
         version: 5.1.4
       kysely:
-        specifier: 0.27.3
-        version: 0.27.3
+        specifier: 0.28.17
+        version: 0.28.17
       kysely-d1:
         specifier: 0.3.0
-        version: 0.3.0(kysely@0.27.3)
+        version: 0.3.0(kysely@0.28.17)
       miniflare:
         specifier: 3.20240405.1
         version: 3.20240405.1
@@ -92,7 +92,7 @@ importers:
         version: 9.5.0
       kysely-codegen:
         specifier: 0.14.2
-        version: 0.14.2(better-sqlite3@9.5.0)(kysely@0.27.3)
+        version: 0.14.2(better-sqlite3@9.5.0)(kysely@0.28.17)
       node-fetch:
         specifier: 3.3.2
         version: 3.3.2
@@ -2620,9 +2620,9 @@ packages:
     peerDependencies:
       kysely: '*'
 
-  kysely@0.27.3:
-    resolution: {integrity: sha512-lG03Ru+XyOJFsjH3OMY6R/9U38IjDPfnOfDgO3ynhbDr+Dz8fak+X6L62vqu3iybQnj+lG84OttBuU9KY3L9kA==}
-    engines: {node: '>=14.0.0'}
+  kysely@0.28.17:
+    resolution: {integrity: sha512-nbD8lB9EB3wNdMhOCdx5Li8DxnLbvKByylRLcJ1h+4SkrowVeECAyZlyiKMThF7xFdRz0jSQ2MoJr+wXux2y0Q==}
+    engines: {node: '>=20.0.0'}
 
   lightningcss-darwin-arm64@1.24.1:
     resolution: {integrity: sha512-1jQ12jBy+AE/73uGQWGSafK5GoWgmSiIQOGhSEXiFJSZxzV+OXIx+a9h2EYHxdJfX864M+2TAxWPWb0Vv+8y4w==}
@@ -6282,23 +6282,23 @@ snapshots:
 
   kleur@4.1.5: {}
 
-  kysely-codegen@0.14.2(better-sqlite3@9.5.0)(kysely@0.27.3):
+  kysely-codegen@0.14.2(better-sqlite3@9.5.0)(kysely@0.28.17):
     dependencies:
       chalk: 4.1.2
       dotenv: 16.4.5
       dotenv-expand: 11.0.6
       git-diff: 2.0.6
-      kysely: 0.27.3
+      kysely: 0.28.17
       micromatch: 4.0.5
       minimist: 1.2.8
     optionalDependencies:
       better-sqlite3: 9.5.0
 
-  kysely-d1@0.3.0(kysely@0.27.3):
+  kysely-d1@0.3.0(kysely@0.28.17):
     dependencies:
-      kysely: 0.27.3
+      kysely: 0.28.17
 
-  kysely@0.27.3: {}
+  kysely@0.28.17: {}
 
   lightningcss-darwin-arm64@1.24.1:
     optional: true
